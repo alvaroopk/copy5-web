@@ -25,13 +25,21 @@ export default function ServicePillars() {
             <Reveal key={pillar.title} delay={i * 0.08}>
               <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-brand/10 bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover">
                 {pillar.image ? (
-                  <div className="relative h-36 w-full overflow-hidden sm:h-44">
+                  <div className="relative h-36 w-full overflow-hidden bg-brand/5 sm:h-44">
                     <Image
                       src={pillar.image}
-                      alt={`${pillar.title} — trabajo de Copy 5`}
+                      alt={
+                        pillar.illustration
+                          ? `Ilustración del servicio de ${pillar.title.toLowerCase()} de Copy 5 en Chamberí, Madrid`
+                          : `${pillar.title} — trabajo de Copy 5`
+                      }
                       fill
                       sizes="(max-width: 1024px) 50vw, 25vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      className={
+                        pillar.illustration
+                          ? "object-contain p-5 transition-transform duration-500 group-hover:scale-105"
+                          : "object-cover transition-transform duration-500 group-hover:scale-105"
+                      }
                     />
                   </div>
                 ) : (
