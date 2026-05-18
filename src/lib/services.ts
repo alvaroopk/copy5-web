@@ -3,6 +3,8 @@ export interface ServicePillar {
   description: string;
   icon: "image" | "pen-tool" | "signpost" | "printer";
   image?: string;
+  /** true cuando `image` es una ilustración de marca (se muestra sin recortar) */
+  illustration?: boolean;
 }
 
 export const SERVICE_PILLARS: ServicePillar[] = [
@@ -11,26 +13,32 @@ export const SERVICE_PILLARS: ServicePillar[] = [
     description:
       "El corazón de Copy 5. Lonas, carteles y vinilos de gran tamaño con impresión nítida y colores que llaman la atención, listos para interior y exterior.",
     icon: "image",
-    image: "/assets/trabajo_01.webp",
+    image: "/assets/copy5_granformato.png",
+    illustration: true,
   },
   {
     title: "Rotulación",
     description:
       "Rótulos y lettering corporativo que dan identidad a tu negocio. Diseño, producción e instalación de tu imagen de marca en cualquier soporte.",
     icon: "pen-tool",
-    image: "/assets/trabajo_05.webp",
+    image: "/assets/copy5_rotulacion.png",
+    illustration: true,
   },
   {
     title: "Señalización",
     description:
       "Señalética y wayfinding profesional para que clientes y visitantes se orienten en tu espacio con claridad y buen diseño.",
     icon: "signpost",
+    image: "/assets/copy5_senales.png",
+    illustration: true,
   },
   {
     title: "Imprenta y tarjetas de visita",
     description:
       "Tarjetas de visita a color o B/N, flyers, sobres, carteles y papelería corporativa con la calidad de imprenta de toda la vida.",
     icon: "printer",
+    image: "/assets/copy5_tarjetavisita.png",
+    illustration: true,
   },
 ];
 
